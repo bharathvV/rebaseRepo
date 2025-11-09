@@ -1,1 +1,2 @@
 This is the new file in master branch with file1.txt
+This is the dev branch added line in dev branch
